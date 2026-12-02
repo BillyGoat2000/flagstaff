@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 168 124" fill="none" role="img" aria-labelledby="title">
+  <title id="title">Luka and Leda — two Bernese mountain dogs</title>
+  <g stroke="#183d31" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Luka: broad head, long ears, white central blaze and chest. -->
+    <path d="M22 32C29 13 58 10 70 28M23 30C14 27 7 41 8 57l4 19 11-9M69 28c10-2 17 12 15 29l-5 17-10-8"/>
+    <path d="M25 37 23 59c-1 17 8 29 23 31 15-2 24-14 23-31l-2-22M29 84l-10 14-3 17M64 84l9 14 3 17"/>
+    <path d="M42 22c2 13 0 23-7 32-5 6-5 15 0 20m15-52c-2 13 0 23 7 32 5 6 5 15 0 20M35 73q11 12 22 0M46 65v11M32 94l14 20 14-20"/>
+    <path d="m29 46 5-1m24 0 5 1"/>
+    <!-- Leda: softer forehead and slightly shorter face. -->
+    <path d="M98 36c8-18 34-18 43-1M98 35c-10-1-17 14-14 29l5 17 10-11m42-35c10 0 17 15 14 30l-5 16-10-11"/>
+    <path d="m100 43-1 20c0 17 7 27 21 29 14-2 22-13 21-29l-2-20M103 88l-10 13-3 14m47-27 10 13 3 14"/>
+    <path d="M116 29c2 12 0 21-6 29-5 6-5 13-1 18m15-47c-2 12 0 21 6 29 5 6 5 13 1 18m-22 0q11 11 22 0m-11-9v12m-13 17 13 18 13-18"/>
+    <path d="m104 51 5-1m22 0 5 1"/>
+  </g>
+  <g fill="#183d31">
+    <ellipse cx="33" cy="53" rx="2.6" ry="2.9"/><ellipse cx="59" cy="53" rx="2.6" ry="2.9"/>
+    <path d="M39 61q7-4 14 0l-3 5q-4 3-8 0Z"/>
+    <ellipse cx="108" cy="57" rx="2.5" ry="2.8"/><ellipse cx="132" cy="57" rx="2.5" ry="2.8"/>
+    <path d="M113 64q7-4 14 0l-3 5q-4 3-8 0Z"/>
+  </g>
+</svg>

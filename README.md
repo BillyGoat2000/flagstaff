@@ -22,3 +22,8 @@ Confirm the email address from the reference, service area, offered services, an
 ## Later Vercel deployment
 
 This is a static site. Select this folder as the project root, use the Other framework preset, and leave the build command unset. Deployment has not been performed.
+
+## Dog logo assets
+
+The primary logo is now a scalable line-art portrait of Luka and Leda. Use assets/logo.svg on light backgrounds, assets/logo-reversed.svg on dark backgrounds, assets/dogs-mark.svg for the standalone emblem, and assets/dogs-icon.svg at favicon sizes. Keep the proportions intact. The original mountain logo is preserved as assets/logo-mountain-original.svg.
+
