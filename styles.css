@@ -22,3 +22,8 @@ label{font-size:14px}input,select,textarea{font-size:16px}.filters button{min-he
 @media(max-width:1000px){.brand img{width:260px}}
 @media(max-width:760px){.brand img{width:250px}.footer-top img{width:280px}}
 @media(max-width:360px){.brand img{width:220px}}
+
+/* Realistic portrait lockup retains legible type beside the dog cutout. */
+.brand img{width:300px;max-height:78px;object-fit:contain}.footer-top img{max-height:none}
+@media(max-width:760px){.brand img{width:250px;max-height:70px}}
+@media(max-width:360px){.brand img{width:220px}}

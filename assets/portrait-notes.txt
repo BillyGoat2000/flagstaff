@@ -1,0 +1,5 @@
+Created using the built-in Imagegen tool, based on the supplied Flagstaff Solutions reference poster.
+
+Prompt: Premium realistic photographic portrait emblem of exactly two Bernese mountain dogs, inspired closely by Luka and Leda in the upper left of the reference. Larger dog on the left, smaller dog on the right. Natural floppy ears, thick tricolor coats, white face blazes and chests, rust eyebrows and cheeks, warm eyes and happy open mouths. Heads and upper chests together, looking at camera. Soft natural lighting, clean transparent cutout, tightly framed. No scenery, lettering, border, collar, or cartoon styling.
+
+dogs-portrait.png is the high-resolution transparent raster master. logo.svg and logo-reversed.svg embed that portrait alongside scalable text. These are hybrid image/typography lockups, not all-vector artwork. Avoid enlarging beyond the portrait's native resolution for print. Earlier line-art assets remain archived but are no longer used on the website.
