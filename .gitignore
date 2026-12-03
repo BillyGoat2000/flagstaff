@@ -1,4 +1,6 @@
 node_modules/
+content/service-image-sources.json
+service-images-review.png
 *.log
 .DS_Store
 Thumbs.db

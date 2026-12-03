@@ -11,7 +11,8 @@
       "Coordination with land clearing and fire mitigation"
     ],
     "featured": true,
-    "slug": "tree-removal"
+    "slug": "tree-removal",
+    "imageAlt": "Cut pine logs and a stump beside a Colorado foothill home"
   },
   {
     "name": "Fire mitigation",
@@ -24,7 +25,8 @@
       "Defensible space",
       "Wildfire risk reduction"
     ],
-    "slug": "fire-mitigation"
+    "slug": "fire-mitigation",
+    "imageAlt": "Managed pine woodland and cleared brush around a mountain home"
   },
   {
     "name": "Snow removal",
@@ -37,7 +39,8 @@
       "Seasonal contracts",
       "Storm response planning"
     ],
-    "slug": "snow-removal"
+    "slug": "snow-removal",
+    "imageAlt": "Orange snowplow on a cleared driveway beside a snowy timber home"
   },
   {
     "name": "Landscaping",
@@ -50,7 +53,8 @@
       "Garden and lawn care",
       "Seasonal maintenance"
     ],
-    "slug": "landscaping"
+    "slug": "landscaping",
+    "imageAlt": "Native flowers, grasses, and boulders in a mountain home garden"
   },
   {
     "name": "Hardscaping",
@@ -63,7 +67,8 @@
       "Stone and boulder work",
       "Outdoor living spaces"
     ],
-    "slug": "hardscaping"
+    "slug": "hardscaping",
+    "imageAlt": "Natural stone patio and seating overlooking Colorado foothills"
   },
   {
     "name": "Roofing & exteriors",
@@ -76,7 +81,8 @@
       "Exterior restoration",
       "Painting and weather protection"
     ],
-    "slug": "roofing-and-exteriors"
+    "slug": "roofing-and-exteriors",
+    "imageAlt": "Standing seam roof and timber exterior of a mountain home"
   },
   {
     "name": "Land clearing",
@@ -89,7 +95,8 @@
       "Access road work",
       "Water storage and infrastructure"
     ],
-    "slug": "land-clearing"
+    "slug": "land-clearing",
+    "imageAlt": "Compact tracked loader on a cleared access area in pine woodland"
   },
   {
     "name": "Permaculture & gardens",
@@ -103,7 +110,8 @@
       "Seed partnership coordination",
       "Produce for homeowners and local markets"
     ],
-    "slug": "permaculture-and-gardens"
+    "slug": "permaculture-and-gardens",
+    "imageAlt": "Raised vegetable beds and gravel paths beside a mountain cabin"
   },
   {
     "name": "Civil services",
@@ -117,7 +125,8 @@
       "Culverts and erosion control",
       "Access roads and utility trenching"
     ],
-    "slug": "civil-services"
+    "slug": "civil-services",
+    "imageAlt": "Gravel access road with rock-lined drainage in the foothills"
   },
   {
     "name": "Property maintenance",
@@ -131,7 +140,8 @@
       "Garage and property cleanup",
       "Customized service plans"
     ],
-    "slug": "property-maintenance"
+    "slug": "property-maintenance",
+    "imageAlt": "Clean cabin porch, windows, and neatly arranged maintenance tools"
   },
   {
     "name": "Firewood production",
@@ -146,6 +156,7 @@
       "Utilizing timber from land clearing",
       "Winter preparedness"
     ],
-    "slug": "firewood-production"
+    "slug": "firewood-production",
+    "imageAlt": "Split firewood stacked beside a cabin with log-processing equipment"
   }
 ]

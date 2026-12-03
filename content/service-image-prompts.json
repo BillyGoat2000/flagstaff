@@ -1,0 +1,51 @@
+{
+  "tool": "image_gen.imagegen",
+  "purpose": "Illustrative service imagery, not customer project photography",
+  "artDirection": "Photorealistic Colorado Front Range foothills; forest greens, timber browns, stone grays, restrained orange accents; soft late-afternoon light. Landscape 1536x1024, centered subjects suitable for 16:9 crops. No text, logos, people, collage, watermarks or exaggerated HDR.",
+  "images": [
+    {
+      "slug": "tree-removal",
+      "subject": "Freshly cut large pine log sections neatly arranged beside a low stump in an open ponderosa pine woodland near a modest timber home. Clean organized tree removal site, remaining trees intact, subtle distant foothills. No active falling trees, no chainsaws or workers."
+    },
+    {
+      "slug": "fire-mitigation",
+      "subject": "Managed open ponderosa woodland around a timber foothill home, low grasses and neatly cleared brush, spaced mature trees, a small orderly pile of removed branches beside gravel access. Show sensible vegetation management, no fire, smoke or burned scenery."
+    },
+    {
+      "slug": "snow-removal",
+      "subject": "Compact orange utility tractor with a front snowplow parked on a freshly cleared mountain-home driveway, snow banks either side, timber home and snowy pines behind, soft winter sunlight. Correct realistic equipment mechanics, no branding or visible operator."
+    },
+    {
+      "slug": "landscaping",
+      "subject": "Beautiful water-wise native garden beside a timber and stone Colorado foothill home. Purple penstemon-like flowers, bunch grasses, mulch, small boulders, ponderosa pines, restrained natural planting, broad eye-level composition."
+    },
+    {
+      "slug": "hardscaping",
+      "subject": "Beautiful natural flagstone patio and low stone retaining wall in a Colorado mountain garden, two simple wooden Adirondack chairs, timber home at edge of frame, ponderosa pine forest and rolling foothills beyond."
+    },
+    {
+      "slug": "roofing-and-exteriors",
+      "subject": "Close architectural three-quarter view of a well-maintained standing seam charcoal metal roof, copper-brown timber siding, clean gutters and stone porch of a modest Colorado mountain home, surrounding pines, roof is main subject."
+    },
+    {
+      "slug": "land-clearing",
+      "subject": "Small orange tracked skid steer parked on a newly cleared access area in Colorado ponderosa woodland. Organized brush pile on one side, intact mature trees retained around clearing, natural dirt and realistic terrain. No operator, no branding, no destruction spectacle."
+    },
+    {
+      "slug": "permaculture-and-gardens",
+      "subject": "Four tidy cedar raised vegetable garden beds with leafy greens, herbs and simple trellises, gravel paths and irrigation tubing, modest mountain cabin and pine forest beyond. Lush productive garden, Colorado summer light, realistic practical layout."
+    },
+    {
+      "slug": "civil-services",
+      "subject": "Well-built curving gravel access driveway across Colorado foothill terrain, visible neat rock-lined drainage swale and realistic corrugated culvert outlet at lower side, pines and timber cabin in background. Focus on grading and functional drainage infrastructure."
+    },
+    {
+      "slug": "property-maintenance",
+      "subject": "Immaculately swept timber cabin porch and clean windows, tidy gravel path, a rake, broom and closed garden tool tote neatly leaning beside the porch, golden pine woodland behind, signals practical seasonal property upkeep."
+    },
+    {
+      "slug": "firewood-production",
+      "subject": "Neatly stacked split firewood in a simple timber rack beside a Colorado mountain cabin, several round logs and a compact hydraulic log splitter parked on gravel, ponderosa pines behind. Detailed natural wood grain, practical orderly work area, no people or branding."
+    }
+  ]
+}
