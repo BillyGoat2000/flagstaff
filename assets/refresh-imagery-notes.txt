@@ -1,0 +1,10 @@
+Website refresh — December 3, 2026
+Tool: built-in Imagegen. All three scenes are AI-generated illustrations, not documentary photographs of customers or completed jobs. The footer identifies illustrative AI imagery.
+
+mountain-home.png: Photorealistic architectural editorial scene of a modest timber and stone mountain home, maintained gravel driveway, native grasses, ponderosa pine woodland, and rolling western foothills. Soft late-afternoon light, quiet shaded left side for headline, no people, text, or logos.
+
+outdoor-living.png: Photorealistic ground-level editorial scene of a natural flagstone walkway, low retaining wall, patio, native grasses and wildflowers beside a timber cabin in pine woodland. Warm light, credible materials and terrain, no people, text, or logos.
+
+luka-leda-garden.png: Realistic outdoor portrait inspired by dogs-portrait.png. Two Bernese mountain dogs side by side, larger dog left, smaller dog right, matching tricolor faces, white blazes, floppy ears and happy expressions. Front paws visible, mountain garden and pine woodland, warm sunlight, no lettering or collars.
+
+Below-the-fold photos use native lazy loading and explicit intrinsic dimensions. The earlier source images remain available for reference.
