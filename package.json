@@ -1,1 +1,15 @@
-{"name":"flagstaff-solutions","version":"1.0.0","private":true,"scripts":{"dev":"node server.mjs","start":"node server.mjs","check":"node --check app.js && node --check server.mjs"}}
+{
+  "name": "flagstaff-solutions",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "node server.mjs",
+    "start": "node server.mjs",
+    "check": "node --check app.js && node --check service-page.js && node --check server.mjs",
+    "optimize:images": "node scripts/optimize-images.cjs",
+    "build:pages": "node scripts/build-service-pages.cjs"
+  },
+  "devDependencies": {
+    "sharp": "^0.35.6"
+  }
+}

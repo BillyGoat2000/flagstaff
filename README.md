@@ -1,29 +1,25 @@
 # Flagstaff Solutions
 
-Local, responsive marketing website with an original SVG mountain logo and all eleven service categories from the brief, including tree removal.
+Responsive static marketing website deployed from main to Vercel.
 
-## Preview
+## Local preview
+Run npm run dev, then open http://localhost:4173. Run npm run check for JavaScript syntax validation.
 
-Run `npm run dev` in this folder, then open http://localhost:4173. No packages need installing. `npm run check` validates JavaScript syntax.
+## Site structure
+- index.html: homepage, static service links, inquiry form, phone/email contact, and mobile contact bar.
+- services/*.html: eleven dedicated service pages with project scope, estimate factors, FAQs, and related services.
+- content/services.json: service catalog used by the page generator.
+- scripts/build-service-pages.cjs: regenerate service pages with npm run build:pages after updating their content or shared homepage header/footer.
+- scripts/optimize-images.cjs: reproduce responsive WebP derivatives, lightweight embedded-logo portraits, and the small PNG favicon with npm run optimize:images. Requires npm install.
+- sitemap.xml and robots.txt: public page discovery. Update the origin if a custom domain is connected.
 
-## Files
+## Contact
+Phone: 516-582-7938. Email: sales@flagstaffsolutions.com.
+The inquiry form prepares an email draft for the visitor to send. It has no submission backend and does not save inquiries. Service-page buttons preselect the corresponding service on the homepage.
 
-- `index.html`: page content and accessible inquiry form
-- `styles.css`: responsive design
-- `app.js`: service catalog, filters, service dialogs, mobile navigation, email inquiry preparation
-- `assets/logo.svg`: reusable vector logo
-- `assets/hero.png`: AI-generated illustrative mountain setting; not a photograph of completed company work
-- `assets/reference.png`: supplied brand reference, displayed as a crop for Luka and Leda
+## Imagery and real-work evidence
+Generated images are illustrative, not completed customer projects. Original full-resolution images are retained but the page serves optimized WebP derivatives. The SVG wordmarks embed an optimized raster portrait; they are hybrid artwork, not all-vector images.
+No verified customer projects, reviews, or team biographies have been supplied. The website uses factual project-planning guidance in their place. See content/REAL-CONTENT.md for the material needed before adding those sections. content/proof.json is an empty editorial intake file, not an active integration.
 
-## Before launch
-
-Confirm the email address from the reference, service area, offered services, and any licensing/insurance language. The supplied 555 phone number was intentionally omitted. No testimonials, credentials, completed projects, or guaranteed response times are claimed. The inquiry form prepares an email for the visitor to send; it has no backend and does not save submissions. Add a real form endpoint if desired before launch. Google Fonts are optional remote resources with system fallbacks. All image assets are local.
-
-## Later Vercel deployment
-
-This is a static site. Select this folder as the project root, use the Other framework preset, and leave the build command unset. Deployment has not been performed.
-
-## Dog logo assets
-
-The primary logo is now a scalable line-art portrait of Luka and Leda. Use assets/logo.svg on light backgrounds, assets/logo-reversed.svg on dark backgrounds, assets/dogs-mark.svg for the standalone emblem, and assets/dogs-icon.svg at favicon sizes. Keep the proportions intact. The original mountain logo is preserved as assets/logo-mountain-original.svg.
-
+## Deployment
+Static site; existing Vercel Git integration deploys main. Generated service HTML and optimized assets are committed, so no build step is required. All eleven pages and the homepage use shared styles. There are no paid runtime dependencies or third-party form services.

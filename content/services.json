@@ -1,0 +1,151 @@
+[
+  {
+    "name": "Tree removal",
+    "category": "land",
+    "icon": "tree",
+    "description": "Remove unwanted trees and plan the access, debris handling, and cleanup together.",
+    "items": [
+      "Tree removal planning and site assessment",
+      "Removal of unwanted trees",
+      "Tree and brush cleanup",
+      "Coordination with land clearing and fire mitigation"
+    ],
+    "featured": true,
+    "slug": "tree-removal"
+  },
+  {
+    "name": "Fire mitigation",
+    "category": "land",
+    "icon": "fire",
+    "description": "Manage brush and vegetation to support defensible space around your home.",
+    "items": [
+      "Vegetation management",
+      "Brush clearing and chipping",
+      "Defensible space",
+      "Wildfire risk reduction"
+    ],
+    "slug": "fire-mitigation"
+  },
+  {
+    "name": "Snow removal",
+    "category": "property",
+    "icon": "snow",
+    "description": "Driveway plowing, road clearing, and traction control for the snowy months.",
+    "items": [
+      "Driveway and road plowing",
+      "Sanding and traction control",
+      "Seasonal contracts",
+      "Storm response planning"
+    ],
+    "slug": "snow-removal"
+  },
+  {
+    "name": "Landscaping",
+    "category": "outdoor",
+    "icon": "leaf",
+    "description": "Native planting, irrigation, and garden care shaped around your property.",
+    "items": [
+      "Native plant design and installation",
+      "Irrigation and water management",
+      "Garden and lawn care",
+      "Seasonal maintenance"
+    ],
+    "slug": "landscaping"
+  },
+  {
+    "name": "Hardscaping",
+    "category": "outdoor",
+    "icon": "brick",
+    "description": "Stone patios, walkways, and retaining walls that make outdoor spaces more usable.",
+    "items": [
+      "Patios and walkways",
+      "Retaining walls",
+      "Stone and boulder work",
+      "Outdoor living spaces"
+    ],
+    "slug": "hardscaping"
+  },
+  {
+    "name": "Roofing & exteriors",
+    "category": "property",
+    "icon": "home",
+    "description": "Roof repairs, gutters, painting, and exterior upkeep from season to season.",
+    "items": [
+      "Roof installation and repair",
+      "Gutter cleaning",
+      "Exterior restoration",
+      "Painting and weather protection"
+    ],
+    "slug": "roofing-and-exteriors"
+  },
+  {
+    "name": "Land clearing",
+    "category": "land",
+    "icon": "tree",
+    "description": "Clear brush, prepare a site, and open up access for your next property project.",
+    "items": [
+      "Tree and brush removal",
+      "Site preparation",
+      "Access road work",
+      "Water storage and infrastructure"
+    ],
+    "slug": "land-clearing"
+  },
+  {
+    "name": "Permaculture & gardens",
+    "category": "outdoor",
+    "icon": "leaf",
+    "description": "Raised beds, edible gardens, and planting plans for productive growing spaces.",
+    "items": [
+      "Design, planting and installation",
+      "Crop maintenance",
+      "Raised beds and hügelkultur systems",
+      "Seed partnership coordination",
+      "Produce for homeowners and local markets"
+    ],
+    "slug": "permaculture-and-gardens"
+  },
+  {
+    "name": "Civil services",
+    "category": "property",
+    "icon": "road",
+    "description": "Driveways, grading, culverts, and drainage that help your property work better.",
+    "items": [
+      "Driveway construction and repair",
+      "Gravel and asphalt paving",
+      "Grading and drainage",
+      "Culverts and erosion control",
+      "Access roads and utility trenching"
+    ],
+    "slug": "civil-services"
+  },
+  {
+    "name": "Property maintenance",
+    "category": "property",
+    "icon": "home",
+    "description": "Seasonal cleanups, window cleaning, and ongoing care for your home and grounds.",
+    "items": [
+      "Seasonal property care",
+      "Driveway and access maintenance",
+      "Window cleaning",
+      "Garage and property cleanup",
+      "Customized service plans"
+    ],
+    "slug": "property-maintenance"
+  },
+  {
+    "name": "Firewood production",
+    "category": "land",
+    "icon": "wood",
+    "description": "Log processing, splitting, stacking, and firewood for the season ahead.",
+    "items": [
+      "Tree cutting and log processing",
+      "Firewood splitting and stacking",
+      "Seasoned firewood sales and delivery",
+      "Custom firewood racks",
+      "Utilizing timber from land clearing",
+      "Winter preparedness"
+    ],
+    "slug": "firewood-production"
+  }
+]
